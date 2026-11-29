@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="DispHub — Native Windows display profile manager on the Microsoft Store, open-sourced under GPL-3.0">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="234" rx="16" />
+    </clipPath>
+    <radialGradient id="disphub-glow" cx="78%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#00744D" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#00744D" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#00744D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="temp-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="emerald-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base editorial card -->
+    <rect x="0" y="0" width="900" height="236" fill="#090c10" />
+    <rect x="0" y="0" width="900" height="236" fill="url(#disphub-glow)" />
+
+    <!-- Left column: kicker -->
+    <line x1="40" y1="36" x2="66" y2="36" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
+    <text x="78" y="39.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.1" fill="#ffffff" fill-opacity="0.58">
+      02 — FEATURED · MICROSOFT STORE · GPL-3.0
+    </text>
+
+    <!-- Editorial wordmark -->
+    <text x="38" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="40" letter-spacing="-1.0">
+      <tspan font-weight="700" fill="#ffffff">Disp</tspan><tspan font-weight="200" font-style="italic" fill="#ffffff" fill-opacity="0.52">Hub</tspan>
+    </text>
+
+    <!-- Description -->
+    <text x="40" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#ffffff" fill-opacity="0.78">
+      Native Windows display profile manager — controlling gamma,
+    </text>
+    <text x="40" y="143" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#ffffff" fill-opacity="0.62">
+      colour temperature, DDC/CI brightness, and multi-GPU vibrance.
+    </text>
+
+    <!-- Crisp tech stack pills -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#ffffff" fill-opacity="0.78">
+      <rect x="40" y="170" width="94" height="26" rx="13" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1" />
+      <text x="87" y="186.5" text-anchor="middle">C# · .NET 10</text>
+
+      <rect x="142" y="170" width="48" height="26" rx="13" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1" />
+      <text x="166" y="186.5" text-anchor="middle">WPF</text>
+
+      <rect x="198" y="170" width="110" height="26" rx="13" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1" />
+      <text x="253" y="186.5" text-anchor="middle">Win32 / NVAPI</text>
+
+      <rect x="316" y="170" width="66" height="26" rx="13" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1" />
+      <text x="349" y="186.5" text-anchor="middle">DDC/CI</text>
+
+      <rect x="390" y="170" width="112" height="26" rx="13" fill="#00744D" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+      <text x="446" y="186.5" text-anchor="middle" fill="#6ee7b7">12+ Languages</text>
+    </g>
+
+    <!-- Right column: bespoke DispHub mini Fluent HUD card -->
+    <g transform="translate(556, 22)">
+      <rect x="0" y="0" width="304" height="192" rx="12" fill="#0d1016" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1" />
+
+      <!-- Mini header -->
+      <circle cx="18" cy="22" r="3.2" fill="#10b981" />
+      <text x="29" y="25.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#ffffff" fill-opacity="0.55">
+        ACTIVE PROFILE
+      </text>
+      <rect x="218" y="12" width="70" height="20" rx="5" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+      <text x="253" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" fill="#ffffff" fill-opacity="0.72">
+        CTRL+ALT+2
+      </text>
+
+      <!-- Profile title -->
+      <text x="16" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">
+        Night Coding
+      </text>
+      <rect x="234" y="40" width="54" height="18" rx="9" fill="#00744D" fill-opacity="0.28" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+      <text x="261" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="0.9" fill="#6ee7b7">
+        SOLAR
+      </text>
+
+      <line x1="16" y1="68" x2="288" y2="68" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+
+      <!-- Slider 1: Brightness -->
+      <text x="16" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#ffffff" fill-opacity="0.52">
+        BRIGHTNESS · DDC/CI
+      </text>
+      <text x="288" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#ffffff" fill-opacity="0.82">
+        72%
+      </text>
+      <rect x="16" y="93" width="272" height="4" rx="2" fill="#ffffff" fill-opacity="0.10" />
+      <rect x="16" y="93" width="196" height="4" rx="2" fill="url(#emerald-bar)" />
+      <circle cx="212" cy="95" r="4.5" fill="#ffffff" />
+
+      <!-- Slider 2: Colour Temp -->
+      <text x="16" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#ffffff" fill-opacity="0.52">
+        COLOUR TEMP
+      </text>
+      <text x="288" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#ffffff" fill-opacity="0.82">
+        4800 K
+      </text>
+      <rect x="16" y="124" width="272" height="4" rx="2" fill="#ffffff" fill-opacity="0.10" />
+      <rect x="16" y="124" width="144" height="4" rx="2" fill="url(#temp-bar)" />
+      <circle cx="160" cy="126" r="4.5" fill="#ffffff" />
+
+      <!-- Slider 3: Vibrance -->
+      <text x="16" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1" fill="#ffffff" fill-opacity="0.52">
+        GPU VIBRANCE
+      </text>
+      <text x="288" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#6ee7b7">
+        +15%
+      </text>
+      <rect x="16" y="155" width="272" height="4" rx="2" fill="#ffffff" fill-opacity="0.10" />
+      <rect x="16" y="155" width="168" height="4" rx="2" fill="url(#emerald-bar)" />
+      <circle cx="184" cy="157" r="4.5" fill="#ffffff" />
+
+      <!-- Mini footer -->
+      <line x1="16" y1="168" x2="288" y2="168" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" />
+      <text x="16" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#ffffff" fill-opacity="0.42">
+        NVIDIA · INTEL · AMD
+      </text>
+      <text x="288" y="182" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#34d399" fill-opacity="0.85">
+        ZERO TELEMETRY
+      </text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="234" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1" />
+</svg>

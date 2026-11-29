@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-label="Quinten De Meyer — Master in Cybersecurity candidate. Cloud infrastructure, security engineering, and Windows software.">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="282" rx="16" />
+    </clipPath>
+    <radialGradient id="emerald-glow" cx="84%" cy="18%" r="54%" fx="84%" fy="18%">
+      <stop offset="0%" stop-color="#00744D" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#00744D" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#00744D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="1" />
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect x="520" y="0" width="380" height="226" fill="url(#grid-fade)" />
+    </mask>
+    <style>
+      .pulse-ring {
+        transform-origin: 632px 38px;
+        animation: pulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.55; }
+        70% { transform: scale(2.4); opacity: 0; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base editorial surface -->
+    <rect x="0" y="0" width="900" height="284" fill="#ffffff" />
+    <rect x="0" y="0" width="900" height="284" fill="url(#emerald-glow)" />
+
+    <!-- Subtle architectural grid & geometric security emblem (top-right) -->
+    <g mask="url(#grid-mask)" opacity="0.06" stroke="#09090b" stroke-width="1">
+      <line x1="600" y1="0" x2="600" y2="226" />
+      <line x1="660" y1="0" x2="660" y2="226" />
+      <line x1="720" y1="0" x2="720" y2="226" />
+      <line x1="780" y1="0" x2="780" y2="226" />
+      <line x1="840" y1="0" x2="840" y2="226" />
+      <line x1="540" y1="64" x2="900" y2="64" />
+      <line x1="540" y1="124" x2="900" y2="124" />
+      <line x1="540" y1="184" x2="900" y2="184" />
+    </g>
+
+    <!-- Minimal concentric vector accent -->
+    <g fill="none" stroke="#047857">
+      <circle cx="786" cy="132" r="56" stroke-opacity="0.16" stroke-width="1" />
+      <circle cx="786" cy="132" r="36" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5" />
+      <circle cx="786" cy="132" r="14" stroke-opacity="0.30" stroke-width="1" />
+      <line x1="786" y1="68" x2="786" y2="82" stroke-opacity="0.26" stroke-width="1" />
+      <line x1="786" y1="182" x2="786" y2="196" stroke-opacity="0.26" stroke-width="1" />
+      <line x1="722" y1="132" x2="736" y2="132" stroke-opacity="0.26" stroke-width="1" />
+      <line x1="836" y1="132" x2="850" y2="132" stroke-opacity="0.26" stroke-width="1" />
+    </g>
+    <circle cx="786" cy="132" r="2.5" fill="#047857" opacity="0.65" />
+
+    <!-- Top row: university kicker -->
+    <line x1="40" y1="38" x2="66" y2="38" stroke="#09090b" stroke-opacity="0.30" stroke-width="1" />
+    <text x="78" y="41.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#52525b">
+      UNIVERSITY WEST (HÖGSKOLAN VÄST) · SWEDEN
+    </text>
+
+    <!-- Top-right location badge -->
+    <rect x="614" y="24" width="246" height="28" rx="14" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1" />
+    <circle class="pulse-ring" cx="632" cy="38" r="3.5" fill="#059669" />
+    <circle cx="632" cy="38" r="3.5" fill="#059669" />
+    <text x="646" y="41.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="0.9" fill="#3f3f46">
+      TROLLHÄTTAN, SE · ANTWERP, BE
+    </text>
+
+    <!-- Oversized editorial display name -->
+    <text x="38" y="120" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="52" letter-spacing="-1.4">
+      <tspan font-weight="700" fill="#09090b">Quinten </tspan><tspan font-weight="200" font-style="italic" fill="#71717a">De Meyer</tspan>
+    </text>
+
+    <!-- Crisp two-line positioning statement -->
+    <text x="40" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#18181b">
+      Master in Cybersecurity candidate.
+    </text>
+    <text x="40" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#52525b">
+      Cloud infrastructure, security engineering, and Windows software.
+    </text>
+
+    <!-- Bottom architectural rule & specialization ledger -->
+    <line x1="40" y1="226" x2="860" y2="226" stroke="#09090b" stroke-opacity="0.09" stroke-width="1" />
+
+    <text x="40" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#52525b">
+      CLOUD INFRASTRUCTURE&#160;&#160;<tspan fill="#047857">—</tspan>&#160;&#160;CYBERSECURITY&#160;&#160;<tspan fill="#047857">—</tspan>&#160;&#160;SOFTWARE DEVELOPMENT
+    </text>
+
+    <text x="860" y="256" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#047857">
+      @qlintenFX
+    </text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="898" height="282" rx="16" fill="none" stroke="#e4e4e7" stroke-width="1" />
+</svg>
