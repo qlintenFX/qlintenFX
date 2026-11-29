@@ -2,12 +2,10 @@
   <a href="https://quinten-de-meyer.be/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-      <img src="assets/banner-light.webp" width="100%" alt="Quinten De Meyer — emerald silk banner">
+      <img src="assets/banner-light.webp" width="100%" alt="Quinten De Meyer — Cloud, Cybersecurity & Software">
     </picture>
   </a>
 </p>
-
-<h1 align="center">Quinten De Meyer</h1>
 
 <p align="center">
   <b>MSc Cybersecurity</b> student at University West · Cloud infrastructure, security engineering &amp; Windows software
