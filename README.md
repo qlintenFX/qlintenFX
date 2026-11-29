@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://quinten-de-meyer.be/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-      <img src="assets/banner-light.svg" width="100%" alt="Quinten De Meyer — Cloud, Cybersecurity & Windows software">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+      <img src="assets/banner-light.webp" width="100%" alt="Quinten De Meyer — emerald silk banner">
     </picture>
   </a>
 </p>
